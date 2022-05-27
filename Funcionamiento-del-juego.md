@@ -11,7 +11,7 @@ En la siguiente imagen se muestra lo que el usuario ve al ejecutar el programa.
 
 IMAGEN________________________________________________
 
-## Pruebas
+# Pruebas
 
 ### 1.Mesa
 En esta prueba al jugador se le muestran tres opciones entre las que tendra que elegir, en una de ellas hallará una clave de gran importancia para el juego, en otra no encontrara nada y en la tercera encontrara una brujula  que le sumara 30 puntos
