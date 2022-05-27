@@ -13,41 +13,41 @@ IMAGEN________________________________________________
 
 ## Pruebas
 
-> ### 1.Mesa
-> En esta prueba al jugador se le muestran tres opciones entre las que tendra que elegir, en una de ellas hallará una clave de gran importancia para el juego, en otra no encontrara nada y en la tercera encontrara una brujula  que le sumara 30 puntos
+### 1.Mesa
+En esta prueba al jugador se le muestran tres opciones entre las que tendra que elegir, en una de ellas hallará una clave de gran importancia para el juego, en otra no encontrara nada y en la tercera encontrara una brujula  que le sumara 30 puntos
 
-> ¿IMAGEN?______________________________
+ ¿IMAGEN?______________________________
 
-> ### 2.Ahorcado
-> Esta prueba consiste en el clasico juego del ahorcado en la cual el jugador tendra 8 intentos para averiguar la palabra, penalizando los fallos con 5 puntos cada uno. Una vez alcanzados los 8 fallos, se dara por perdida la prueba
+### 2.Ahorcado
+Esta prueba consiste en el clasico juego del ahorcado en la cual el jugador tendra 8 intentos para averiguar la palabra, penalizando los fallos con 5 puntos cada uno. Una vez alcanzados los 8 fallos, se dara por perdida la prueba
 
-> ¿IMAGRN?________________________________
+ ¿IMAGRN?________________________________
 
-> ### 3.Caja fuerte
-> En esta prueba sencillamente el juego le va a pedir al usuario una clave, y le ofrecera dos opciones; volver a la habitacion para buscar esa clave en el caso de que no la haya encontrado o podra ingresar la clave si la sabe o quiere aventurarse a adivinarla, el usuario tendra 3 intentos. Si el jugador fallara tres veces habra perdido el juego indistintamente de los puntos que haya obtenido
+### 3.Caja fuerte
+En esta prueba sencillamente el juego le va a pedir al usuario una clave, y le ofrecera dos opciones; volver a la habitacion para buscar esa clave en el caso de que no la haya encontrado o podra ingresar la clave si la sabe o quiere aventurarse a adivinarla, el usuario tendra 3 intentos. Si el jugador fallara tres veces habra perdido el juego indistintamente de los puntos que haya obtenido
 
-> ¿IMAGEN?______________________
+¿IMAGEN?______________________
 
-> ### 4.Test pirata
+### 4.Test pirata
 
-> Esta prueba consta de un sencillo test de 10 preguntas sobre piratas del caribe. Cada pregunta consta de tres posibles respuestas con una unica opcion valida. Cada acierto sera premiado con 5 puntos y los fallos no restarán
+Esta prueba consta de un sencillo test de 10 preguntas sobre piratas del caribe. Cada pregunta consta de tres posibles respuestas con una unica opcion valida. Cada acierto sera premiado con 5 puntos y los fallos no restarán
 
-> ¿IMAGEN?_______________________
+¿IMAGEN?_______________________
 
-> ### 5.Test calculo
+### 5.Test calculo
 
-> Esta prueba consta de un sencillo test de 5 preguntas sobre diferentes ecuaciones u operaciones matematicas.El jugador debera ingrsar la solucion por teclado, obviamente solo existe una solución valida. Cada acierto sera premiado con 5 puntos y los fallos no restarán
+Esta prueba consta de un sencillo test de 5 preguntas sobre diferentes ecuaciones u operaciones matematicas.El jugador debera ingrsar la solucion por teclado, obviamente solo existe una solución valida. Cada acierto sera premiado con 5 puntos y los fallos no restarán
 
-> ¿IMAGEN?__________________
+¿IMAGEN?__________________
 
-> ### 6.Baul
+### 6.Baul
 
-> En esta prueba al jugador se le da a elegir entre el ron y el agua, en caso de elgir la primera opcion obtendra 30 puntos, y el jugador no podra volver a realizar esta prueba evitando asi el fraude. En cambio si elige la opcion del agua se le restaran 5 puntos.
+En esta prueba al jugador se le da a elegir entre el ron y el agua, en caso de elgir la primera opcion obtendra 30 puntos, y el jugador no podra volver a realizar esta prueba evitando asi el fraude. En cambio si elige la opcion del agua se le restaran 5 puntos.
 
-> ¿IMAGEN?______________________________
+ ¿IMAGEN?______________________________
 
-> ### 7.Random
->  Esta prueba consiste en adivinar en 10 intentos un numero comprendido entre 1 y 30, cada error restara 5 puntos
+### 7.Random
+Esta prueba consiste en adivinar en 10 intentos un numero comprendido entre 1 y 30, cada error restara 5 puntos
 
 ¿IMAGEN?______________________________________
 
