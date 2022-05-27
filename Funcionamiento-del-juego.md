@@ -1,7 +1,7 @@
 
 Como se indica en el diagrama de flujo, lo primero q se ve al iniciar el programa es el menú principal, donde el usuario veras las 3 opciones que puede elegir. Las opciones son jugar, instrucciones y salir
 
-En el programa se han utilizado 2 librerías distintas, [Escape.h](https://github.com/aigora/twE105_2122-el_mate_del_loco/blob/master/Codigo/Escape.h) y [Pruebas.h](https://github.com/aigora/twE105_2122-el_mate_del_loco/blob/master/Codigo/Pruebas.h), para organizar las distintas pruebas.
+En el programa se ha utilizado 1 librería, [Escape.h](https://github.com/aigora/twE105_2122-el_mate_del_loco/blob/master/Codigo/Escape.h)  para organizar las distintas pruebas y funcionalidades.
 
 Para la gran mayoria de mensajes que imprime el juego en pantalla se han utilizado ficheros para tener una manera mas eficiente y sencilla de actualizar los textos ademas de una lectura de codigo mas sencilla.
 
@@ -9,7 +9,8 @@ Para la gran mayoria de mensajes que imprime el juego en pantalla se han utiliza
 
 En la siguiente imagen se muestra lo que el usuario ve al ejecutar el programa.
 
-IMAGEN________________________________________________
+<img width="748" alt="Captura de Pantalla 2022-05-27 a las 23 21 57" src="https://user-images.githubusercontent.com/79969541/170790961-82529b3e-25de-46b6-86ee-88109aa2e44e.png">
+
 
 # Pruebas
 
